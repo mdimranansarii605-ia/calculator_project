@@ -1,0 +1,134 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #0a0a0a, #3a4452);
+    padding: 5px;
+}
+
+
+.Calculator {
+    margin:0;
+    width: 100%;
+    max-width: 380px;
+    border: 1px solid #10a4e3;
+    border-radius: 16px;
+    padding: 20px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgba(21, 185, 81, 0.5);
+}
+.Calculator h2 {
+    color: white;
+    text-align: center;
+    font-size: 24px;
+    padding: 12px;
+    margin-bottom: 15px;
+
+    border: 1px solid #10a4e3;
+    border-radius: 10px;
+    border-bottom: 3px solid #65bcc7;
+
+    background: rgba(255, 255, 255, 0.05);
+}
+
+input {
+    width: 100%;
+    height: 100px;
+    padding: 15px;
+    margin: 10px 0 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: 1px 3px 15px rgba(213, 14, 14, 0.2);
+    text-align: right;
+    font-size: clamp(25px, 7vw, 40px);
+    color: white;
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: white;
+}
+
+.Calculator div {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+button {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 1 / 1;
+    max-width: 65px;
+    border: none;
+    margin: 6px 0;
+    border-radius: 50%;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    font-size: clamp(16px, 4vw, 22px);
+    background: transparent;
+    color: white;
+    box-shadow: -8px -8px 15px rgba(122, 98, 28, 0.5);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.90);
+}
+button:focus,
+button:active {
+    outline: none;
+    border-radius: 50%;
+}
+
+.eqlbtn {
+    color: #e0ebe2;
+    font-size: 30px;
+    background-color: #e2830e;
+}
+
+.oprator {
+    color: #e33e10;
+    font-size: 24px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+    .Calculator {
+        padding: 15px;
+    }
+
+    input {
+        height: 85px;
+    }
+
+    button {
+        margin: 5px 0;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 320px) {
+    .Calculator {
+        padding: 10px;
+    }
+
+    input {
+        font-size: 25px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
